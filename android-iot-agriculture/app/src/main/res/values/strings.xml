@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">IoT Agriculture</string>
+    <string name="temperature_title">Temperature (°C)</string>
+    <string name="humidity_title">Humidity (%)</string>
+    <string name="moisture_title">Soil Moisture (%)</string>
+    <string name="connect_button">Connect to ESP32</string>
+    <string name="refresh_button">Refresh Data</string>
+    <string name="connection_status">ESP32 Status:</string>
+    <string name="ip_hint">ESP32 IP Address (e.g., 192.168.1.100)</string>
+    <string name="last_update">Last Update: Never</string>
+    <string name="disconnected">Disconnected</string>
+    <string name="connected">Connected</string>
+    <string name="connecting">Connecting...</string>
+    <string name="reconnect">Reconnect</string>
+</resources>
